@@ -13,4 +13,4 @@
 ![Draw.io](https://testerhouse.com/wp-content/uploads/2019/10/drawio-log.png)
 * **Draw.io** <hr/>
 ![Pentaho](https://miro.medium.com/max/2400/1*EMEANIXZP2H55rTm_S1FCQ.png)
-* **Pentaho Data Integration 9.0.0 ** <hr/>
+* **Pentaho Data Integration 9.0.0** <hr/>
