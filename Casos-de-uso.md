@@ -1,6 +1,4 @@
 # Caso de uso General
-
-
 ![](https://scontent.fuio1-1.fna.fbcdn.net/v/t1.0-9/136391117_103675078367131_7170025517458548178_n.jpg?_nc_cat=103&ccb=2&_nc_sid=730e14&_nc_ohc=oDkKWcXelCMAX8f-w2u&_nc_ht=scontent.fuio1-1.fna&oh=56588dea222b46de5b39e1f0cdcb8b53&oe=602421DA)
 
 # Gestionar Usuarios
@@ -40,4 +38,12 @@
 
 ![](https://scontent.fuio1-1.fna.fbcdn.net/v/t1.0-9/136685637_103684845032821_6986142425217702958_n.jpg?_nc_cat=111&ccb=2&_nc_sid=730e14&_nc_ohc=D5Fjhddpv5gAX_JeS17&_nc_ht=scontent.fuio1-1.fna&oh=3cf3be7b06e2cc85a897fd2cb0228d78&oe=60222579)
 
+## Diagrama de despligue
+![Diagrama 1](https://pbs.twimg.com/media/Es7dpPoXYAA6cX6?format=jpg&name=medium)
+## Diagrama de componentes
+![Diagrama de componentes](https://pbs.twimg.com/media/Es7dpdjW8AEOkT1?format=jpg&name=large)
+## Diagrama de casos de uso-base de datos
+![Casos de uso-base de datos](https://pbs.twimg.com/media/Es7do-wXMAQZS1T?format=jpg&name=large)
+## Diagrama de casos de uso-base de datos dimensión
+![Casos de uso-dimensional](https://pbs.twimg.com/media/Es7dpsVW8AMobE6?format=jpg&name=900x900)
 
