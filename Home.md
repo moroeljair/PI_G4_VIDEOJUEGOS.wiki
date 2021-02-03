@@ -17,7 +17,7 @@
 </tr>
 </table>
 
-# Colaboradores 
+<h1 style="color:red">Colaboradores >
 Estudiantes de ingeniería en las ciencias de la computación.
 
 <table>
@@ -43,13 +43,24 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <th><p>Descripción:</p><p> Persona completamente capacitada y apegada a sus ideales. Entregada a su trabajo y comprometido al bien comun</p></th>
 </tr>
 <tr>
-<th></th>
-<th></th>
-<th></th>
+<th><p>Edad:21</p></th>
+<th><p>Edad:21</p></th>
+<th><p>Edad:20</p></th>
+<th><p>Edad:20</p></th>
+</tr>
+<tr>
+<th><p>Teléfono:0984523421</p></th>
+<th><p>Teléfono:0999834233</p></th>
+<th><p>Teléfono:0912344111</p></th>
+<th><p>Teléfono:0974542521</p></th>
 </tr>
 </table>
+<h3>Las consolas utilizadas</h3>
+<ul> 
+<li>Nintendo Switch</li>
+<li>Nintendo Switch</li>
+<li>Nintendo Switch</li>
+<li>Nintendo Switch</li>
 
-
-
-
+</ul>
 <a href="https://josuemoralesgarrix.wixsite.com/my-site-1">Información del proyecto</a>
