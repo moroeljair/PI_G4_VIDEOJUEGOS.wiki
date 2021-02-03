@@ -7,15 +7,14 @@
 ## QUÉ OFRECEMOS
 <p>Analytic J^4 te ofrece lo más actual en videojuegos , consolas y datos estadísticos. La obtención y exposición de los datos será lo primordial en esta página</p>
 
-## BENEFICIOS DE LOS VIDEOJUEGOS
+##  BENEFICIOS DE LOS VIDEOJUEGOS
 <table>
 <tr>
 <th>Mayor inteligencia: Algunos usuarios de juegos de video han demostrado mayor rendimiento, velocidad y precisión en sus actividades diarias.</th>
-<th></th>
-<th></th>
-<th></th>
+<th>Más alerta: Este tipo de entretenimiento mejora las habilidades de los niños con dislexia y, además, aumenta la capacidad de atención.</th>
+<th>Analgésicos: Los videojuegos, sobre todo los de realidad virtual, ayudan a reducir la ansiedad por algún malestar físico, al disminuir el estrés y el miedo.</th>
+<th>Vista de águila: Las personas fanáticas de los juegos de acción tienen mayor sensibilidad para distinguir los cambios sutiles en el brillo de una imagen.</th>
 </tr>
-
 </table>
 
 # Colaboradores 
@@ -35,7 +34,18 @@ Estudiantes de ingeniería en las ciencias de la computación.
 
 <th><img src="https://scontent.fuio10-1.fna.fbcdn.net/v/t1.0-0/c0.40.206.206a/p206x206/36483022_410623652771469_5650770153588129792_o.jpg?_nc_cat=108&ccb=2&_nc_sid=da31f3&_nc_ohc=2XY0ErzWI1cAX_fEiD-&_nc_ht=scontent.fuio10-1.fna&tp=27&oh=a46a827286c679b6428dc4b0d5772da5&oe=60251236" width="280" height="280"></th>
 
-<th><img src="https://scontent.fuio1-1.fna.fbcdn.net/v/t1.15752-0/p206x206/138650928_1304787056565650_8568456665023616938_n.jpg?_nc_cat=101&ccb=2&_nc_sid=58c789&_nc_ohc=rDmYI43vtHEAX9cWrNq&_nc_ht=scontent.fuio1-1.fna&tp=6&oh=793846715adecb4dabdbac871d4b8859&oe=60218594" width="280" height="280"></th>
+<th><img src="https://scontent.fuio1-1.fna.fbcdn.net/v/t1.15752-0/p206x206/138650928_1304787056565650_8568456665023616938_n.jpg?_nc_cat=101&ccb=2&_nc_sid=58c789&_nc_ohc=rDmYI43vtHEAX9cWrNq&_nc_ht=scontent.fuio1-1.fna&tp=6&oh=793846715adecb4dabdbac871d4b8859&oe=60218594" width="280" height="200"></th>
+</tr>
+<tr>
+<th><p>Descripción:</p><p> Rápido entendimientos de los problemas y necesidades que se tiene dentro de la empresa. Colabora con ideas nuevas e innovadoras para poder mejorar la empresa, día a día. </p></th>
+<th><p>Descripción:</p><p> Organiza y administra el equipo de trabajo, llenándolos de responsabilidades personales, asignando tareas a cada uno de sus trabajadores y explicándoles los problemas que tienen que resolver</p></th>
+<th><p>Descripción:</p><p> Entusiasta y capacitado, entregado a su trabajo al ciento porciento. Comprometido a estudiar y analizar los problemas comunes que presenta la empresa.</p></th>
+<th><p>Descripción:</p><p> Persona completamente capacitada y apegada a sus ideales. Entregada a su trabajo y comprometido al bien comun</p></th>
+</tr>
+<tr>
+<th></th>
+<th></th>
+<th></th>
 </tr>
 </table>
 
