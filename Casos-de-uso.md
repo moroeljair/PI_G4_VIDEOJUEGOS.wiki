@@ -1,3 +1,5 @@
+<p>La siguiente página se mostrará los casos de usos utilizados en el proyecto</p>
+
 # Caso de uso General
 ![](https://scontent.fuio1-1.fna.fbcdn.net/v/t1.0-9/136391117_103675078367131_7170025517458548178_n.jpg?_nc_cat=103&ccb=2&_nc_sid=730e14&_nc_ohc=oDkKWcXelCMAX8f-w2u&_nc_ht=scontent.fuio1-1.fna&oh=56588dea222b46de5b39e1f0cdcb8b53&oe=602421DA)
 
