@@ -58,9 +58,29 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <h3>Las consolas utilizadas</h3>
 <ul> 
 <li>Nintendo Switch</li>
-<li>Nintendo Switch</li>
-<li>Nintendo Switch</li>
-<li>Nintendo Switch</li>
+<li>Xbox 360</li>
+<li>Playstation</li>
+<li>Playstation 3</li>
+<li>Xbox One</li>
+<li>Nintendo DS</li>
+<li>Atari 3600</li>
+<li>Gamecube</li>
+<li>Nintendo 64</li>
+<li>Sega Saturn</li>
+<li>Wii</li>
+<li>Sega Dreamcast</li>
+<li>Playstation 2</li>
+<li>GameBoy Micro</li>
+
+<h3>Paises con mayor influencia de videojuegos</h3>
+<ul>
+<li>China</li>
+<li>Estados Unidos</li>
+<li>Japon</li>
+<li>Corea del Sur</li>
+<li>Corea del Sur</li>
+<li>Corea del Sur</li>
+</ul>
 
 </ul>
 <a href="https://josuemoralesgarrix.wixsite.com/my-site-1">Información del proyecto</a>
