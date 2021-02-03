@@ -17,9 +17,9 @@
 </tr>
 </table>
 
-<h1 style="color:red">Colaboradores >
-Estudiantes de ingeniería en las ciencias de la computación.
+<h1>Colaboradores</h1>
 
+Estudiantes de ingeniería en las ciencias de la computación.
 <table>
 <tr>
 <th>Jhon Idrovo</th>
@@ -43,16 +43,16 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <th><p>Descripción:</p><p> Persona completamente capacitada y apegada a sus ideales. Entregada a su trabajo y comprometido al bien comun</p></th>
 </tr>
 <tr>
-<th><p>Edad:21</p></th>
-<th><p>Edad:21</p></th>
-<th><p>Edad:20</p></th>
-<th><p>Edad:20</p></th>
+<th><p>Edad: 21</p></th>
+<th><p>Edad: 21</p></th>
+<th><p>Edad: 20</p></th>
+<th><p>Edad: 20</p></th>
 </tr>
 <tr>
-<th><p>Teléfono:0984523421</p></th>
-<th><p>Teléfono:0999834233</p></th>
-<th><p>Teléfono:0912344111</p></th>
-<th><p>Teléfono:0974542521</p></th>
+<th><p>Teléfono: 0984523421</p></th>
+<th><p>Teléfono: 0999834233</p></th>
+<th><p>Teléfono: 0912344111</p></th>
+<th><p>Teléfono: 0974542521</p></th>
 </tr>
 </table>
 <h3>Las consolas utilizadas</h3>
@@ -71,16 +71,18 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <li>Sega Dreamcast</li>
 <li>Playstation 2</li>
 <li>GameBoy Micro</li>
-
+</ul>
 <h3>Paises con mayor influencia de videojuegos</h3>
 <ul>
 <li>China</li>
 <li>Estados Unidos</li>
-<li>Japon</li>
+<li>Japón</li>
 <li>Corea del Sur</li>
-<li>Corea del Sur</li>
-<li>Corea del Sur</li>
-</ul>
-
+<li>Alemania</li>
+<li>Reino Unido</li>
+<li>Francia</li>
+<li>Canadá</li>
+<li>Italia</li>
+<li>España</li>
 </ul>
 <a href="https://josuemoralesgarrix.wixsite.com/my-site-1">Información del proyecto</a>
