@@ -1,1 +1,2 @@
-![2](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Apache_Software_Foundation_Logo_%282016%29.svg/1280px-Apache_Software_Foundation_Logo_%282016%29.svg.png)
+<h2>Esta licencia esta bajo a nombre de:</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Apache_Software_Foundation_Logo_%282016%29.svg/1280px-Apache_Software_Foundation_Logo_%282016%29.svg.png" width="800" height="260">
